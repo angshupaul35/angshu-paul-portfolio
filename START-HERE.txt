@@ -1,0 +1,35 @@
+ANGSHU PAUL   /   YOUR FIRST WEB PORTFOLIO
+
+Open it on your ASUS laptop
+1. Right-click the ZIP in Downloads and choose Extract All.
+2. Open the extracted folder. Double-click index.html (it may appear as index).
+3. Select View my work. Open each demo, then use Portfolio to return.
+   Only the external Freelancer link needs internet access.
+
+Make your first edit in VS Code
+1. Open VS Code. Choose File > Open Folder and select the extracted folder.
+2. Click index.html in the left sidebar. Press Ctrl+F and search for
+   Aspiring Web Developer
+3. Try changing those three words to Web Design Student.
+4. Press Ctrl+S, switch to the browser and press Ctrl+R.
+5. To undo the change, return to VS Code. Press Ctrl+Z, save and refresh.
+   Your edits affect only the extracted files. The hosted copy stays unchanged.
+
+How it fits together
+- index.html contains the homepage text, project links and contact details.
+- style.css controls colours, type, spacing and phone layouts. Search for
+  --gold to find the main accent colour.
+- main.js handles the menu, time in India and username copy button.
+- restaurant.html and restaurant.js show the menu and calculate the bill.
+  Change the 90 beside Lime soda to 100. Add two and check for a total of 200.
+- kumonine.html and watch.js show the watch concept and power its demo bag.
+- demos.css styles the restaurant and watch pages.
+- Leave the fonts and images folders next to the HTML files.
+  DM Sans and Cormorant Garamond include their licence files in fonts.
+  The scenery, dish and watch are AI-generated illustrations for these pages.
+
+Before sharing
+Check that the Freelancer link opens your own completed profile and that your
+introduction and services match what you want to offer. Present both demos as
+practice projects. They do not take orders, payments or reservations.
+The order and bag reset on reload. Copying a summary doesn't send anything.

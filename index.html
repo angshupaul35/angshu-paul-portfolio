@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Angshu Paul | Web Portfolio</title>
+  <meta name="description" content="Explore web design projects by Angshu Paul, an aspiring web developer and AI & ML student at SRM Institute of Science and Technology.">
+  <link rel="icon" href="images/ap.svg">
+  <link rel="preload" href="images/landscape.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2a16 16 0 0 0 7 7l2-3 5 2v4a2 2 0 0 1-2 2A19 19 0 0 1 2 5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-5.5h4a6 6 0 0 1 6 5.5v2z"/></symbol>
+  </svg>
+  <a class="skip" href="#work">Skip to projects</a>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#home" aria-label="Angshu Paul home"><img src="images/ap.svg" alt=""></a>
+      <nav id="links" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a>
+      </nav>
+      <a href="#contact" class="button contact"><svg aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <!-- Introduction. Change your headline and your role here. -->
+    <section class="hero" id="home">
+      <div class="art"></div>
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <div class="eyebrow">Hello, I’m</div>
+          <h1>Angshu <em>Paul</em></h1>
+          <p class="role">Aspiring Web Developer <span></span> AI &amp; ML Student</p>
+          <div class="actions">
+            <a href="#work" class="button gold"><svg aria-hidden="true"><use href="#grid"/></svg>View my work</a>
+            <a href="#about" class="button"><svg aria-hidden="true"><use href="#person"/></svg>About me</a>
+          </div>
+        </div>
+        <div class="meta">
+          <a href="#work"><i class="mouse"></i>Scroll to explore</a>
+          <div><svg aria-hidden="true"><use href="#pin"/></svg> India <span></span><time id="clock">IST</time></div>
+        </div>
+      </div>
+    </section>
+    <!-- Both demos open as separate pages inside this project. -->
+    <section id="work" class="wrap part">
+      <div class="eyebrow">Portfolio</div>
+      <h2>Selected <em>work</em></h2>
+      <div class="projects">
+        <article>
+          <a class="cover" href="restaurant.html" aria-label="Explore the Ila restaurant demo"><img src="images/food.webp" alt="Prawn curry and appam on a banana leaf" loading="lazy"><span class="ila">Ila</span></a>
+          <div class="line"><h3>Ila Kitchen</h3><a href="restaurant.html">View demo</a></div>
+          <p>A coastal Indian restaurant concept. Filter the menu, build an order and plan a table request.</p>
+        </article>
+        <article>
+          <a class="cover" href="kumonine.html" aria-label="Explore the KUMONINE watch demo"><img src="images/watch.webp" alt="Black and gold watch on volcanic rock" loading="lazy"><span class="kumo">KUMONINE</span></a>
+          <div class="line"><h3>KUMONINE</h3><a href="kumonine.html">View demo</a></div>
+          <p>A product page for my lifestyle brand concept. Explore the watch details and choose a bracelet size.</p>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="wrap part split">
+      <div><div class="eyebrow">About me</div><h2>Hi, I’m <em>Angshu.</em></h2></div>
+      <div>
+        <p>I’m from Agartala, India, and I study Computer Science with a focus on AI and Machine Learning at SRM Institute of Science and Technology.</p>
+        <p>I’m learning front-end development by building small websites. I use AI to help write and understand code, then try out the designs on different screen sizes.</p>
+        <h3 class="small">Skills I’m developing</h3>
+        <p class="skills">HTML <b>·</b> CSS <b>·</b> JavaScript <b>·</b> Python</p>
+      </div>
+    </section>
+    <section class="wrap part split" id="services">
+      <div><div class="eyebrow">Services</div><h2>What I <em>build</em></h2></div>
+      <div class="list">
+        <details open><summary>Landing pages</summary><p>A focused page for one product, event or offer, with photos, key details and a clear way to enquire.</p></details>
+        <details><summary>Personal portfolios</summary><p>A short introduction, selected projects and contact details for students and independent creators.</p></details>
+        <details><summary>Restaurant websites</summary><p>Mobile-friendly menus with filters, prices and an order summary guests can share with the restaurant.</p></details>
+      </div>
+    </section>
+    <section id="contact" class="wrap part">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Have a project <em>in mind?</em></h2>
+      <p>Tell me what you’d like to build, who it’s for and when you need it.</p>
+      <address class="direct-contact">
+        <a href="tel:+919366733657"><svg aria-hidden="true"><use href="#phone"/></svg><span>+91 9366733657</span></a>
+        <a href="mailto:angshupaul35@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><span>angshupaul35@gmail.com</span></a>
+      </address>
+      <div id="reach" class="actions">
+        <a class="button gold" href="https://www.freelancer.com/u/angshup5" target="_blank" rel="noopener noreferrer">Freelancer · @angshup5</a>
+        <button class="button" id="copy">Copy username</button>
+      </div>
+      <p id="notice" role="status"></p>
+    </section>
+  </main>
+  <footer class="wrap"><div>© 2026 Angshu Paul</div><a href="#home">Back to top</a></footer>
+</body>
+</html>

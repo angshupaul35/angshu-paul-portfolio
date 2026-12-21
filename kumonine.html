@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KUMONINE | Nocturne watch concept by Angshu Paul</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="demos.css">
+  <script defer src="watch.js"></script>
+</head>
+<body class="watch">
+  <div class="ribbon"><a href="index.html#work">Angshu Paul · Portfolio</a><span>Product demo</span></div>
+  <div class="demo-nav wrap">
+    <a class="word" href="#">KUMONINE</a>
+    <a href="#design">Details</a>
+    <button id="bag-open" class="pill">Bag (0)</button>
+  </div>
+  <main>
+    <section class="product wrap">
+      <button id="enlarge" aria-label="Enlarge watch photograph"><img src="images/watch.webp" alt="Black metal watch with gold indices and a brushed gold bezel"><span>Zoom +</span></button>
+      <div class="product-info">
+        <div class="eyebrow">Black steel collection</div>
+        <h1>Nocturne</h1>
+        <p>Brushed gold meets a deep black dial. Twelve slender markers leave the face open, with gold hands set against the dark finish.</p>
+        <div class="price">₹8,990</div>
+        <div class="line"><strong>Bracelet size</strong><button class="plain" id="guide">Size guide</button></div>
+        <div class="filters" aria-label="Bracelet size">
+          <button aria-pressed="false">Small</button><button aria-pressed="true">Medium</button><button aria-pressed="false">Large</button>
+        </div>
+        <button class="button gold" id="add">Add to bag</button>
+        <p class="fine">Concept product · Demo only</p>
+      </div>
+    </section>
+    <section class="wrap part split" id="design">
+      <div><div class="eyebrow">Design notes</div><h2>The finer <em>details</em></h2></div>
+      <div>
+        <details open><summary>Case and dial</summary><p>A 40 mm round case frames a sunray dial. A champagne gold bezel catches the light along the outer edge.</p></details>
+        <details><summary>Bracelet fit</summary><p>The three-link black bracelet comes in three lengths. Use the size guide to choose the closest fit for your wrist.</p></details>
+        <details><summary>Can I order this watch?</summary><p>This is a portfolio concept for KUMONINE. You can try the bag and size controls here. No payments or orders are taken.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><div>KUMONINE · Product concept</div><a href="index.html#work">Portfolio</a></footer>
+  <dialog id="photograph" aria-label="Watch detail">
+    <button class="close" aria-label="Close photograph">×</button>
+    <img src="images/watch.webp" alt="Close view of the Nocturne dial">
+  </dialog>
+  <dialog id="sizes" aria-label="Bracelet size guide">
+    <button class="close" aria-label="Close guide">×</button>
+    <h3>Size guide</h3><p>Measure around your wrist just above the wrist bone. If between sizes, choose the larger one.</p>
+    <p>Small · 14–16 cm<br>Medium · 16–18 cm<br>Large · 18–20 cm</p>
+  </dialog>
+  <dialog id="bag" aria-label="Shopping bag">
+    <button class="close" aria-label="Close bag">×</button><h3>Your bag</h3>
+    <div id="items"></div><p id="total" aria-live="polite"></p>
+    <button class="button gold" id="back">Continue exploring</button>
+    <p class="fine">Demo bag only. Checkout is disabled.</p>
+  </dialog>
+</body>
+</html>

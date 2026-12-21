@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ila Kitchen | Restaurant demo by Angshu Paul</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="demos.css">
+  <script src="restaurant.js" defer></script>
+</head>
+<body class="kitchen">
+  <div class="ribbon"><a href="index.html#work">Angshu Paul · Portfolio</a><span>Restaurant demo</span></div>
+  <div class="demo-nav wrap">
+    <a class="word" href="#">Ila Kitchen</a>
+    <a href="#menu">Menu</a>
+    <button class="pill" id="show-order">Order (0)</button>
+  </div>
+  <main>
+    <section class="food-hero">
+      <div class="wrap">
+        <div class="eyebrow">Coastal Indian kitchen</div>
+        <h1>A taste of<br><em>the coast.</em></h1>
+        <p>Crisp appams, coconut curries and slow Sunday lunches.</p>
+        <div class="actions">
+          <a href="#menu" class="button">Explore menu</a>
+          <button class="plain" id="reserve">Plan a visit</button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap part" id="menu">
+      <h2>Our menu</h2>
+      <div class="filters" aria-label="Filter our menu">
+        <button aria-pressed="true">All</button><button aria-pressed="false">Vegetarian</button><button aria-pressed="false">Seafood</button><button aria-pressed="false">Drinks</button>
+      </div>
+      <div id="dishes"></div>
+      <button id="review" class="pill" hidden>Review order</button>
+    </section>
+  </main>
+  <footer class="wrap"><div>Fictional restaurant · Demo only</div><a href="index.html#work">Portfolio</a></footer>
+  <dialog id="order" aria-labelledby="order-title">
+    <button class="close" aria-label="Close order">×</button>
+    <h3 id="order-title">Your order</h3>
+    <div id="order-list"></div>
+    <button class="pill" id="copy-order">Copy order</button>
+    <p class="message" role="status"></p>
+    <p class="fine">This demo creates an order summary only. No food will be ordered.</p>
+  </dialog>
+  <dialog id="visit" aria-labelledby="visit-title">
+    <button class="close" aria-label="Close visit planner">×</button>
+    <h3 id="visit-title">Plan a visit</h3>
+    <p class="fine">Prepare a table request for this fictional restaurant. No booking will be sent.</p>
+    <form>
+      <label>Visit date<input type="date" required></label>
+      <label>Time<select><option>12:30 pm</option><option>1:30 pm</option><option>7:00 pm</option><option>8:30 pm</option></select></label>
+      <label>Guests<input type="number" min="1" max="8" value="2" required></label>
+      <button class="pill">Preview request</button>
+    </form>
+    <p class="message" role="status"></p>
+  </dialog>
+</body>
+</html>
